@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment Variables / Secrets
+.env
+.env.test
+.env.production
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor and OS-specific files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Optional: Build and Coverage directories (for the future)
+coverage/
+dist/
+build/
